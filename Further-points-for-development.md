@@ -4,8 +4,8 @@ Power-up item/ability: Buy and/or form a skill tree. e.g. roll twice take the ma
 
 AI: characters, making decisions.
 
-Modes: survival, race, negative win.
+Modes: survival, as fast/much as possible, negative win, coop, teamwork.
 
-Product: trading between players, mapping to real world.
+Product: trading between players, mapping to real world, draw words in terminal.
 
 Advanced rules and limitations.
