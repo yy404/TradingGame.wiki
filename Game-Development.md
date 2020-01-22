@@ -18,10 +18,11 @@ v0.0| base code | fast/most-win mode
 * Attributes: paying back besides money. e.g. brave to unlock high risk, lucky to increase dividends.
 * AI: characters, algorithms for making decisions.
 * Modes: 
-  * general: classic, coop/team, simulation, arcade
+  * general: classic, coop/team, simulation, arcade, story
   * survival (like Tower Defense), heal/eat to keep health
   * Attack&Defense (like Auto Chess), strategy
   * Gomoku (paying for pieces), collect/exchange cards(stocks), board game
   * web crawler: news/articles as map, headlines, titles, vocabulary/glossary, ASCII
+  * Level design, step-by-step learning finance/math.
 * Product: trading between players, mapping to real world, drawing words in terminal.
 * Advanced rules/limitations
